@@ -6,6 +6,11 @@ A modern, full-stack queue management system designed to streamline customer ser
 
 The Smart Queue Management System is a web-based application that allows organizations to efficiently manage customer queues, issue tickets, and track service requests. The system supports multiple sectors and services, enabling better organization and reduced wait times.
 
+## 🔗 Quick Links
+
+- 📦 **Repository**: [GitHub](https://github.com/malak-khouja/Smart-Queue-Management-System)
+- 🌐 **Live Demo**: [View Live](https://filedattenteintelligente.netlify.app/)
+
 ## ✨ Features
 
 - **User Authentication**: Secure login and signup for clients and personnel
